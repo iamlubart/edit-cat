@@ -159,7 +159,7 @@ main>.band{margin:16px var(--g);padding:24px 20px;border-radius:16px;background:
 .frame{margin-top:24px}.yt,.play,.frame{border-radius:12px;overflow:hidden}.vv{gap:24px}.vv h3{font-size:17px;margin-top:10px}.go{gap:12px;margin:16px 0 24px;flex-wrap:nowrap}
 .price div{justify-content:flex-start;gap:16px;margin-top:16px}.price .t{margin-block:12px 0}.price form{width:100%}.price b{font-size:32px}.price sup{font-size:20px;margin-left:6px;vertical-align:baseline}.price .btn{font-size:17px}.price .ny-do{margin:12px 0 0;font-size:17px}.price .n{margin-top:12px}
 
-.plan h2{margin-bottom:8px}.plan h2+p{margin-bottom:20px}.plan summary{font-size:17px;min-height:56px}.plan ol{padding-left:26px}.plan li p{font-size:15px}.plan li b a{display:inline-block;padding-block:6px}.u{font-size:17px}
+.plan h2{margin-bottom:8px}.plan h2+p{margin-bottom:20px}.plan summary{font-size:17px;min-height:56px}.plan ol{padding-left:26px}.plan li p{font-size:15px}.plan li b a{padding-block:8px}.plan li i{display:block;margin:2px 0 0}.u{font-size:17px}
 .rh p{margin-top:8px}.rv{gap:12px;margin:20px calc(-1*var(--g)) 0;padding-inline:var(--g);scroll-padding-inline:var(--g)}.revs figure{background:var(--card);border-radius:16px;padding:20px;flex-basis:86%}
 
 .about>img{order:-1;height:340px;object-position:50% 22%}.about h1{margin-bottom:12px}
@@ -169,7 +169,7 @@ main>.band{margin:16px var(--g);padding:24px 20px;border-radius:16px;background:
 .list{margin-top:20px}.item h2{font-size:17px}.post li>a:only-child{display:inline-block;padding-block:8px}.post{margin-top:12px}.post .meta{font-size:15px;margin:10px 0 20px}.crumb{display:inline-block;line-height:44px}.terms h1{margin-bottom:20px}
 
 footer{padding:32px var(--g) 28px;background:none;border-top:1px solid var(--grey)}
-.btn.mo{display:flex}.sign .mo{margin-top:16px}footer .mo{margin-bottom:20px}footer ul{gap:0 24px}footer a:not(.btn){display:block}footer p{margin-top:12px;padding-top:16px;border-color:var(--grey);color:var(--soft);gap:12px;flex-wrap:wrap}
+.btn.mo{display:flex}.more.mo{display:inline-block}.sign .mo{margin-top:16px}footer .mo{margin-bottom:20px}footer ul{gap:0 24px}footer a:not(.btn){display:block}footer p{margin-top:12px;padding-top:16px;border-color:var(--grey);color:var(--soft);gap:12px;flex-wrap:wrap}
 
 .buy{position:fixed;inset:auto 0 0;z-index:8;display:flex;align-items:center;gap:20px;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:#000;border-top:1px solid var(--grey);visibility:hidden;transform:translateY(100%);transition:transform .2s,visibility .2s}
 .buy.show{visibility:visible;transform:none}.buy b{font-size:20px;white-space:nowrap}.buy .btn{flex:1}
