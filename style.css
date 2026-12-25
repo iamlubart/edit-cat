@@ -189,3 +189,4 @@ h1,h2,h3{text-wrap:balance}
 @media(max-width:600px){.fl{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scrollbar-width:none;gap:8px;margin-top:20px}.fl+.fl{margin-top:10px}.fl button{flex:none;min-height:44px;border-radius:22px}.item h2{padding:12px 16px 4px}.item p{padding:0 16px 12px}}
 .cont{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px 60px}.jar{max-width:340px}.jar p{margin:0 0 16px}.cont .pid{display:inline-block;line-height:42px;border-radius:22px;padding:0 24px}
 @media(max-width:820px){.jar{max-width:none;color:var(--soft)}.cont .pid{color:#fff}}
+.fl.mr{justify-content:center;margin-top:32px}.more[hidden]{display:none}

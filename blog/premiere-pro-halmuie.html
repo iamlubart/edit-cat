@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Premiere Pro гальмує і лагає: що робити | Edit Cat</title>
+<meta name="description" content="Чому Premiere Pro гальмує на 4K та відео з телефона, як увімкнути проксі, відеокарту й почистити кеш. По кроках.">
+<link rel="canonical" href="https://editcat.app/blog/premiere-pro-halmuie.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Edit Cat"><meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Premiere Pro гальмує: як пришвидшити монтаж"><meta property="og:description" content="Чому Premiere Pro гальмує на 4K та відео з телефона, як увімкнути проксі, відеокарту й почистити кеш. По кроках.">
+<meta property="og:url" content="https://editcat.app/blog/premiere-pro-halmuie.html"><meta property="og:image" content="https://editcat.app/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Premiere Pro гальмує: як пришвидшити монтаж", "description": "Чому Premiere Pro гальмує на 4K та відео з телефона, як увімкнути проксі, відеокарту й почистити кеш. По кроках.", "image": "https://editcat.app/img/og.jpg", "datePublished": "2026-12-26", "articleSection": "Файли й збої", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/premiere-pro-halmuie.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../style.css?v=15"><script src="../menu.js?v=2" defer></script></head><body>
+<header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
+<nav id="menu" aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html" class="up">Про мене</a><a href="../kursy.html" class="up">Курси</a><a href="../blog.html" aria-current="page" class="up">Блог</a><a class="mo" href="https://kurs.editcat.app/proba">Безкоштовні уроки</a><a class="mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a></nav><a class="in up" href="https://kurs.editcat.app/kurs">Увійти</a><button class="mb" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"></button></header>
+<main>
+<section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Premiere Pro гальмує: як пришвидшити монтаж</h1><p class="meta">Любомир Гаврильчак, 26 грудня 2026<br><a href="../blog.html#premiere-pro">Premiere Pro</a> · <a href="../blog.html#faily">Файли й збої</a></p>
+<p>Картинка смикається, після пробілу пауза, а ти вже забув, що хотів зробити. Почни з найпростішого.</p>
+<h2>Зменш якість перегляду</h2>
+<p>Під вікном <b>Program</b> вибери <b>1/2</b> або <b>1/4</b>. Готове відео залишиться в повній якості, легше стане лише комп'ютеру.</p>
+<h2>Перевір, чи працює відеокарта</h2>
+<p>Відкрий <b>File → Project Settings → General</b>. У полі Renderer має стояти прискорення <b>GPU</b>: CUDA, OpenCL або Metal. Якщо там Software Only, онови драйвер відеокарти.</p>
+<h2>Зроби проксі</h2>
+<p>Відео з телефонів, дронів і багатьох камер сильно стиснуте, і саме через це воно важке для монтажу.</p>
+<ol>
+<li>Виділи кліпи в панелі Project.</li>
+<li>Права кнопка, <b>Proxy → Create Proxies</b>.</li>
+<li>Вибери невелику роздільність і дочекайся кінця.</li>
+<li>Додай під вікно Program кнопку <b>Toggle Proxies</b> й увімкни її.</li>
+</ol>
+<p>Експорт усе одно піде з оригіналів.</p>
+<h2>Прорахуй важке місце</h2>
+<p>Червона смуга над таймлайном означає, що ділянка важка. Виділи її точками <b>I</b> та <b>O</b> й натисни <b>Enter</b>. Смуга стане зеленою.</p>
+<h2>Почисть</h2>
+<ul>
+<li>видали старий <b>Media Cache</b> в налаштуваннях;</li>
+<li>залиш вільними хоча б 15–20% диска;</li>
+<li>перенеси проєкт і відео на SSD. Звичайний жорсткий диск часто і є вузьким місцем;</li>
+<li>закрий браузер.</li>
+</ul>
+<h2>Раптово почало гальмувати</h2>
+<p>Згадай, що додав останнім. Шумозаглушення, стабілізація та великі фото на 50 мегапікселів уповільнюють усе. Вимкни ефект кнопкою <b>fx</b> і перевір.</p>
+<h2>Якщо нічого не допомогло</h2>
+<p>Створи новий проєкт і імпортуй туди старий. Іноді накопичені дрібні збої зникають разом зі старим файлом.</p>
+<aside><p>У курсі Premiere Pro ти змонтуєш перше відео від порожньої папки до експорту.</p><a class="btn" href="../premiere-pro.html">Подивитися програму</a></aside>
+<h2>Читай також</h2>
+<ul><li><a href="proksi-final-cut.html">Проксі у Final Cut Pro: що робити, коли відео гальмує</a></li><li><a href="noutbuk-dlia-montazhu.html">Ноутбук для монтажу відео: на що дивитися</a></li></ul></article></div></section>
+
+</main>
+<footer><a class="btn w mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a><div><ul><li><a href="https://www.instagram.com/iamlubart">Instagram</a></li><li><a href="https://www.facebook.com/iamlubart">Facebook</a></li><li><a href="https://www.tiktok.com/@iameditcat">Tiktok</a></li><li><a href="https://www.youtube.com/@editcat">YouTube</a></li></ul><a href="../umovy.html">Умови та Положення</a><a class="pid" href="https://send.monobank.ua/jar/6WUFX7Mb1" target="_blank" rel="noopener">Підтримати</a></div><p><span>© <script>document.write(new Date().getFullYear())</script></span><span>Оплата карткою, Apple Pay, Google Pay</span></p></footer>
+<a class="ask" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a>
+</body></html>
