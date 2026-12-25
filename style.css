@@ -171,6 +171,14 @@ main>.band{margin:16px var(--g);padding:24px 20px;border-radius:16px;background:
 footer{padding:32px var(--g) 28px;background:none;border-top:1px solid var(--grey)}
 .btn.mo{display:flex}.more.mo{display:inline-block}.sign .mo{margin-top:16px}footer .mo{margin-bottom:20px}footer ul{gap:0 24px}footer a:not(.btn){display:block}footer p{margin-top:12px;padding-top:16px;border-color:var(--grey);color:var(--soft);gap:12px;flex-wrap:wrap}
 
+/* Менше порожнього місця й повторів. */
+h1,h2,h3{text-wrap:balance}
+.row+.lead,.two+.mid{padding-top:0}
+.kr i{display:none}.kr.nums.st{gap:0;background:var(--card);border-radius:16px;padding:4px 16px}.kr>div{padding:14px 0;border-radius:0;background:none}.kr>div+div{border-top:1px solid var(--grey)}
+.more.fr{display:flex;align-items:center;justify-content:center;min-height:52px;margin:12px 0 0!important;border-radius:40px;background:var(--grey);font-weight:700;text-decoration:none}
+.dates div>p:first-child{display:flex;align-items:baseline;gap:10px;font-weight:700}
+.revs blockquote.cut{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}.rd{align-self:flex-start;min-height:44px;padding:0;border:0;background:none;color:var(--lil);font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+
 .buy{position:fixed;inset:auto 0 0;z-index:8;display:flex;align-items:center;gap:20px;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:#000;border-top:1px solid var(--grey);visibility:hidden;transform:translateY(100%);transition:transform .2s,visibility .2s}
 .buy.show{visibility:visible;transform:none}.buy b{font-size:20px;white-space:nowrap}.buy .btn{flex:1}
 }

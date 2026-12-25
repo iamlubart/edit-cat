@@ -14,3 +14,13 @@ if (buy) {
   addEventListener('resize', see);
   see();
 }
+
+// Довгі відгуки на телефоні згорнуті, щоб сусідні картки не були порожніми.
+if (matchMedia('(max-width:820px)').matches) for (const q of document.querySelectorAll('.revs blockquote')) {
+  q.classList.add('cut');
+  if (q.scrollHeight <= q.clientHeight + 4) { q.classList.remove('cut'); continue; }
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'rd'; b.textContent = 'Читати далі';
+  b.onclick = () => { q.classList.remove('cut'); b.remove(); };
+  q.after(b);
+}
