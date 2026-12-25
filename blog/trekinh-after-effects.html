@@ -10,12 +10,14 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Трекінг в After Effects: як прикріпити текст до об'єкта у відео", "description": "Як зробити, щоб напис тримався даху, стіни чи дороги у відео. 3D Camera Tracker і Track Motion в After Effects: різниця, порядок дій і часті помилки.", "image": "https://editcat.app/img/st-trekinh-after-effects.webp", "datePublished": "2026-12-25", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/trekinh-after-effects.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
 <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="../style.css?v=15"><script src="../menu.js?v=2" defer></script></head><body>
+<link rel="stylesheet" href="../style.css?v=16"><script src="../menu.js?v=2" defer></script><script type="application/ld+json" class="v">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Трекінг: уривок уроку", "description": "Уривок з уроку 12 курсу After Effects від Edit Cat.", "thumbnailUrl": "https://editcat.app/img/k-ae12-157-p.webp", "uploadDate": "2026-12-26", "duration": "PT65S", "contentUrl": "https://editcat.app/video/k-ae12-157.mp4"}</script>
+</head><body>
 <header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
 <nav id="menu" aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html" class="up">Про мене</a><a href="../kursy.html" class="up">Курси</a><a href="../blog.html" aria-current="page" class="up">Блог</a><a class="mo" href="https://kurs.editcat.app/proba">Безкоштовні уроки</a><a class="mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a></nav><a class="in up" href="https://kurs.editcat.app/kurs">Увійти</a><button class="mb" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"></button></header>
 <main>
 <section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Трекінг в After Effects: як прикріпити текст до об'єкта у відео</h1><p class="meta">Любомир Гаврильчак, 25 грудня 2026<br><a href="../blog.html#after-effects">After Effects</a> · <a href="../blog.html#efekty">Ефекти</a></p><img src="../img/st-trekinh-after-effects.webp" alt="" width="1200" height="675">
 <p>Дрон летить над будинком, а на даху тримається напис, ніби його там намалювали. Це трекінг. Він виглядає складно, але основне After Effects робить сам. Коли я хочу здивувати клієнта, беру саме його.</p>
+<p class="vl"><a href="#urok">▶ Подивитися на відео, 65 с</a></p>
 <h2>Два способи</h2>
 <ul>
 <li><b>Track Camera</b> (3D Camera Tracker) підходить, коли рухається камера: проліт дрона, прохід по кімнаті. Текст тримається місця, навіть коли частина точок виходить із кадру.</li>
@@ -31,6 +33,7 @@
 <li>Увімкни для тексту 3D і прив'яжи його до цього Null через <b>Parent</b>.</li>
 <li>Поверни й зменш текст так, щоб він ліг на поверхню.</li>
 </ol>
+<figure class="sh"><img src="../img/k-ae12-226.webp" alt="Точки камери, до яких кріпиться текст" width="1200" height="617" loading="lazy" decoding="async"><figcaption>Точки камери, до яких кріпиться текст</figcaption></figure>
 <p>Запусти відео: напис має триматися місця.</p>
 <h2>Щоб виглядало справжнім</h2>
 <ul>
@@ -40,8 +43,10 @@
 <li>Підніми текст трохи над поверхнею, і камера ніби пролітатиме повз нього.</li>
 <li>Напис може виїжджати з-за даху: сховай зайве маскою, теж прив'язаною до Null.</li>
 </ul>
+<figure class="sh"><img src="../img/k-ae12-445.webp" alt="Напис стоїть на даху й рухається разом із ним" width="1200" height="617" loading="lazy" decoding="async"><figcaption>Напис стоїть на даху й рухається разом із ним</figcaption></figure>
 <h2>Track Motion для окремого об'єкта</h2>
 <p>Вибери відео, натисни <b>Track Motion</b> і постав точки на контрастні деталі, які легко відрізнити від фону. Якщо об'єкт повертається чи наближається, увімкни Rotation і Scale. Далі <b>Analyze</b>, вибери ціллю порожній Null і натисни <b>Apply</b>. Текст прив'яжи до Null.</p>
+<figure class="sh"><img src="../img/k-ae12-796.webp" alt="Дві точки Track Motion на контрастних місцях" width="1200" height="617" loading="lazy" decoding="async"><figcaption>Дві точки Track Motion на контрастних місцях</figcaption></figure>
 <h2>Якщо не виходить</h2>
 <ul>
 <li><b>Точок не видно.</b> Вибери сам ефект 3D Camera Tracker, а не лише шар.</li>
@@ -49,7 +54,7 @@
 <li><b>Текст не рухається.</b> Перевір, чи ввімкнено 3D.</li>
 <li><b>Усе тремтить.</b> На відео замало деталей або воно змазане. Візьми інший фрагмент.</li>
 </ul>
-<aside><p>У курсі це показано крок за кроком, з файлами для практики.</p><a class="btn" href="../after-effects.html">Подивитися програму</a></aside>
+<aside class="ur" id="urok"><h2>Як це виглядає на практиці</h2><video controls preload="none" playsinline width="1280" height="720" poster="../img/k-ae12-157-p.webp" src="../video/k-ae12-157.mp4"></video><p>Уривок з уроку 12 «Трекінг», курс After Effects.</p><p>Хочеш побачити більше? Весь урок і файли для практики є в курсі.</p><div class="ug"><a class="btn" href="../after-effects.html#kupyty">Купити курс</a><a href="https://kurs.editcat.app/proba#/ae/1">Спершу безкоштовні уроки</a></div></aside>
 <h2>Читай також</h2>
 <ul><li><a href="plavna-animatsiia-after-effects.html">Плавна анімація в After Effects: чому рух виглядає механічним</a></li><li><a href="bitreit-dlia-video.html">Який бітрейт ставити при експорті відео</a></li></ul></article></div></section>
 </main>

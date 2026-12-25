@@ -10,12 +10,14 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Кольорокорекція у Premiere Pro і як додати LUT", "description": "Як вирівняти кадри за світлом у Premiere Pro, накласти LUT через Adjustment Layer і де шукати Lumetri Color у нових версіях.", "image": "https://editcat.app/img/og.jpg", "datePublished": "2026-12-26", "articleSection": "Колір", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/kolorokorektsiia-lut-premiere-pro.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
 <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="../style.css?v=15"><script src="../menu.js?v=2" defer></script></head><body>
+<link rel="stylesheet" href="../style.css?v=16"><script src="../menu.js?v=2" defer></script><script type="application/ld+json" class="v">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Базова кольорокорекція та LUT: уривок уроку", "description": "Уривок з уроку 10 курсу Premiere Pro від Edit Cat.", "thumbnailUrl": "https://editcat.app/img/k-pr10-333-p.webp", "uploadDate": "2026-12-26", "duration": "PT46S", "contentUrl": "https://editcat.app/video/k-pr10-333.mp4"}</script>
+</head><body>
 <header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
 <nav id="menu" aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html" class="up">Про мене</a><a href="../kursy.html" class="up">Курси</a><a href="../blog.html" aria-current="page" class="up">Блог</a><a class="mo" href="https://kurs.editcat.app/proba">Безкоштовні уроки</a><a class="mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a></nav><a class="in up" href="https://kurs.editcat.app/kurs">Увійти</a><button class="mb" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"></button></header>
 <main>
 <section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Кольорокорекція у Premiere Pro і як додати LUT</h1><p class="meta">Любомир Гаврильчак, 26 грудня 2026<br><a href="../blog.html#premiere-pro">Premiere Pro</a> · <a href="../blog.html#kolir">Колір</a></p>
 <p>Спершу кадри роблять схожими один на одного, потім додають загальний настрій. Якщо почати з LUT, усі недоліки стануть тільки помітнішими.</p>
+<p class="vl"><a href="#urok">▶ Подивитися на відео, 46 с</a></p>
 <h2>Де шукати інструменти</h2>
 <p>До Premiere 26 включно є робочий простір <b>Color</b> із панеллю <b>Lumetri Color</b>. У Premiere 27 цю панель прибрали: колір перенесли в окремий режим <b>Color</b> вгорі вікна, а сам ефект Lumetri Color можна додати з панелі Effects. Назви повзунків знайомі, тому порядок роботи той самий.</p>
 <h2>Крок 1. Вирівняй кадри</h2>
@@ -25,9 +27,11 @@
 <li><b>Shadows</b> і <b>Blacks</b>: опусти, якщо чорне виглядає сірим.</li>
 <li><b>Temperature</b>: прибери зайву синяву чи жовтизну.</li>
 </ol>
+<figure class="sh"><img src="../img/k-pr10-60.webp" alt="Кадр і графік, за яким його вирівнюють" width="935" height="525" loading="lazy" decoding="async"><figcaption>Кадр і графік, за яким його вирівнюють</figcaption></figure>
 <p>Обережно з Blacks: якщо переборщити, у темних місцях нічого не буде видно.</p>
 <h2>Крок 2. Скопіюй на сусідні кадри</h2>
 <p>Кадри з однієї зйомки правлять однаково. Скопіюй кліп, виділи інші, натисни праву кнопку й <b>Paste Attributes</b>. Залиш галочку лише біля кольору.</p>
+<figure class="sh"><img src="../img/k-pr10-120.webp" alt="Paste Attributes: лишаємо тільки колір" width="600" height="338" loading="lazy" decoding="async"><figcaption>Paste Attributes: лишаємо тільки колір</figcaption></figure>
 <h2>Крок 3. Додай LUT</h2>
 <ol>
 <li>У панелі Project створи <b>New Item → Adjustment Layer</b>.</li>
@@ -35,10 +39,11 @@
 <li>Додай на нього Lumetri Color, у розділі <b>Creative</b> відкрий список <b>Look</b> і через <b>Browse</b> вибери файл.</li>
 <li>Повзунком <b>Intensity</b> зменш силу.</li>
 </ol>
+<figure class="sh"><img src="../img/k-pr10-345.webp" alt="LUT на шарі поверх усіх кадрів" width="760" height="428" loading="lazy" decoding="async"><figcaption>LUT на шарі поверх усіх кадрів</figcaption></figure>
 <p>Так один LUT працює для всього ролика, і його легко вимкнути. Графіку поклади вище за цей шар, щоб кольори бренду не змінилися.</p>
 <h2>Перевір шкіру</h2>
 <p>Насиченість понад 110 майже завжди робить обличчя помаранчевими. Дивись на людей, а не на небо: якщо шкіра природна, решту глядач пробачить.</p>
-<aside><p>У курсі Premiere Pro ти змонтуєш перше відео від порожньої папки до експорту.</p><a class="btn" href="../premiere-pro.html">Подивитися програму</a></aside>
+<aside class="ur" id="urok"><h2>Як це виглядає на практиці</h2><video controls preload="none" playsinline width="1280" height="720" poster="../img/k-pr10-333-p.webp" src="../video/k-pr10-333.mp4"></video><p>Уривок з уроку 10 «Базова кольорокорекція та LUT», курс Premiere Pro.</p><p>Хочеш побачити більше? Весь урок і файли для практики є в курсі.</p><div class="ug"><a class="btn" href="../premiere-pro.html#kupyty">Купити курс</a><a href="https://kurs.editcat.app/proba#/pr/1">Спершу безкоштовні уроки</a></div></aside>
 <h2>Читай також</h2>
 <ul><li><a href="kolorokorektsiia-final-cut.html">Кольорокорекція у Final Cut Pro: простий порядок для початківця</a></li><li><a href="plavnyi-zum-premiere-pro.html">Як зробити плавне наближення у Premiere Pro</a></li></ul></article></div></section>
 

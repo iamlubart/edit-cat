@@ -10,20 +10,24 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Плавна анімація в After Effects: чому рух виглядає механічним", "description": "Анімація рухається, але виглядає як робот? Easy Ease, графік швидкості, Motion Blur і зациклення в After Effects простими словами.", "image": "https://editcat.app/img/st-plavna-animatsiia-after-effects.webp", "datePublished": "2026-12-25", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/plavna-animatsiia-after-effects.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
 <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="../style.css?v=15"><script src="../menu.js?v=2" defer></script></head><body>
+<link rel="stylesheet" href="../style.css?v=16"><script src="../menu.js?v=2" defer></script><script type="application/ld+json" class="v">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Природна анімація + плагін для спрощення роботи: уривок уроку", "description": "Уривок з уроку 6 курсу After Effects від Edit Cat.", "thumbnailUrl": "https://editcat.app/img/k-ae6-23-p.webp", "uploadDate": "2026-12-26", "duration": "PT45S", "contentUrl": "https://editcat.app/video/k-ae6-23.mp4"}</script>
+</head><body>
 <header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
 <nav id="menu" aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html" class="up">Про мене</a><a href="../kursy.html" class="up">Курси</a><a href="../blog.html" aria-current="page" class="up">Блог</a><a class="mo" href="https://kurs.editcat.app/proba">Безкоштовні уроки</a><a class="mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a></nav><a class="in up" href="https://kurs.editcat.app/kurs">Увійти</a><button class="mb" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"></button></header>
 <main>
 <section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Плавна анімація в After Effects: чому рух виглядає механічним</h1><p class="meta">Любомир Гаврильчак, 25 грудня 2026<br><a href="../blog.html#after-effects">After Effects</a> · <a href="../blog.html#animatsiia">Титри й анімація</a></p><img src="../img/st-plavna-animatsiia-after-effects.webp" alt="" width="1200" height="675">
 <p>Поставив дві точки, об'єкт поїхав зліва направо, але виглядає дешево. Зазвичай причина одна: він рухається з постійною швидкістю. У житті так майже нічого не рухається. Машина розганяється з нуля і гальмує перед зупинкою, і око чекає того самого від графіки.</p>
+<p class="vl"><a href="#urok">▶ Подивитися на відео, 45 с</a></p>
 <h2>Easy Ease за одну кнопку</h2>
 <ol>
 <li>Виділи обидві ключові точки.</li>
 <li>Натисни <b>F9</b>.</li>
 </ol>
+<figure class="sh"><img src="../img/k-ae6-50.webp" alt="Один квадрат рухається рівно, другий плавно" width="1195" height="730" loading="lazy" decoding="async"><figcaption>Один квадрат рухається рівно, другий плавно</figcaption></figure>
 <p>Точки зміняться з ромбів на пісочні годинники, а рух отримає розгін і гальмування. Це вже помітно краще.</p>
 <h2>Налаштуй графік швидкості</h2>
 <p>F9 дає однаковий результат для всіх. Щоб рух мав характер, відкрий <b>Graph Editor</b> і вибери <b>Edit Speed Graph</b>. По горизонталі час, по вертикалі швидкість.</p>
+<figure class="sh"><img src="../img/k-ae6-118.webp" alt="Speed Graph з плавним розгоном" width="775" height="435" loading="lazy" decoding="async"><figcaption>Speed Graph з плавним розгоном</figcaption></figure>
 <p>Потягни ручки точок:</p>
 <ul>
 <li>пік ближче до початку: об'єкт швидко влітає й м'яко зупиняється. Добре для появи титрів;</li>
@@ -33,18 +37,20 @@
 <p>Якщо графік схожий на рівну лінію, рух залишився механічним.</p>
 <h2>Увімкни Motion Blur</h2>
 <p>Помахай рукою перед камерою, і вона розмиється. Графіка без розмиття на швидкому русі здається ривками. Увімкни <b>Motion Blur</b> для шару й загальний перемикач над таймлайном. Чим швидший рух, тим сильніше розмиття, а нерухомі елементи залишаться чіткими.</p>
+<figure class="sh"><img src="../img/k-ae6-160.webp" alt="Перемикач Motion Blur на шарі" width="775" height="435" loading="lazy" decoding="async"><figcaption>Перемикач Motion Blur на шарі</figcaption></figure>
 <h2>Зациклений рух</h2>
 <p>Для фону чи іконки, яка рухається весь ролик, не треба копіювати точки. Затисни Alt (на маку Option), натисни на годинник біля параметра й напиши:</p>
 <ul>
 <li><code>loopOut()</code> повторює рух від початку;</li>
 <li><code>loopOut("pingpong")</code> рухає туди й назад, як м'ячик.</li>
 </ul>
+<figure class="sh"><img src="../img/k-ae6-372.webp" alt="Вираз loopOut на властивості Position" width="670" height="363" loading="lazy" decoding="async"><figcaption>Вираз loopOut на властивості Position</figcaption></figure>
 <p>Вистачить двох ключових точок. Що ближче вони одна до одної, то швидший цикл.</p>
 <h2>Швидше з плагіном</h2>
 <p>Коли анімації багато, щоразу відкривати графіки довго. Я користуюся плагіном <b>Motion Tools</b>: розгін і гальмування там задаються повзунками одразу для всіх виділених точок.</p>
 <h2>Вправа на 15 хвилин</h2>
 <p>Зроби два квадрати, які проїжджають той самий шлях за дві секунди. Перший залиш як є, другому додай Easy Ease, графік і Motion Blur. Запусти разом. Після цього механічний рух помічатимеш усюди.</p>
-<aside><p>У курсі це показано крок за кроком, з файлами для практики.</p><a class="btn" href="../after-effects.html">Подивитися програму</a></aside>
+<aside class="ur" id="urok"><h2>Як це виглядає на практиці</h2><video controls preload="none" playsinline width="1280" height="720" poster="../img/k-ae6-23-p.webp" src="../video/k-ae6-23.mp4"></video><p>Уривок з уроку 6 «Природна анімація + плагін для спрощення роботи», курс After Effects.</p><p>Весь урок відкритий, реєстрація не потрібна. Хочеш побачити більше? У курсі 39 уроків і файли для практики.</p><div class="ug"><a class="btn" href="https://kurs.editcat.app/proba#/ae/6">Дивитися весь урок</a><a href="../after-effects.html#kupyty">Купити курс</a></div></aside>
 <h2>Читай також</h2>
 <ul><li><a href="trekinh-after-effects.html">Трекінг в After Effects: як прикріпити текст до об'єкта у відео</a></li><li><a href="bitreit-dlia-video.html">Який бітрейт ставити при експорті відео</a></li></ul></article></div></section>
 </main>

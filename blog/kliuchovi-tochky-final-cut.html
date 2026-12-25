@@ -10,12 +10,14 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Ключові точки у Final Cut Pro: анімація логотипа й тексту", "description": "Як працюють ключові точки у Final Cut Pro: виліт логотипа, плавне розмиття фону й кіношні смуги. Покроково для початківців.", "image": "https://editcat.app/img/og.jpg", "datePublished": "2026-12-26", "articleSection": "Титри й анімація", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/kliuchovi-tochky-final-cut.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
 <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="../style.css?v=15"><script src="../menu.js?v=2" defer></script></head><body>
+<link rel="stylesheet" href="../style.css?v=16"><script src="../menu.js?v=2" defer></script><script type="application/ld+json" class="v">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Анімація та ключові точки: уривок уроку", "description": "Уривок з уроку 14 курсу Final Cut Pro від Edit Cat.", "thumbnailUrl": "https://editcat.app/img/k-fc14-48-p.webp", "uploadDate": "2026-12-26", "duration": "PT45S", "contentUrl": "https://editcat.app/video/k-fc14-48.mp4"}</script>
+</head><body>
 <header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
 <nav id="menu" aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html" class="up">Про мене</a><a href="../kursy.html" class="up">Курси</a><a href="../blog.html" aria-current="page" class="up">Блог</a><a class="mo" href="https://kurs.editcat.app/proba">Безкоштовні уроки</a><a class="mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a></nav><a class="in up" href="https://kurs.editcat.app/kurs">Увійти</a><button class="mb" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"></button></header>
 <main>
 <section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Ключові точки у Final Cut Pro: анімація логотипа й тексту</h1><p class="meta">Любомир Гаврильчак, 26 грудня 2026<br><a href="../blog.html#final-cut">Final Cut Pro</a> · <a href="../blog.html#animatsiia">Титри й анімація</a></p>
 <p>Щоб логотип вилетів зверху або фон плавно розмився, After Effects не потрібен. Вистачить двох ключових точок у самому Final Cut Pro.</p>
+<p class="vl"><a href="#urok">▶ Подивитися на відео, 45 с</a></p>
 <h2>Як це працює</h2>
 <p>Ключова точка запам'ятовує значення в певний момент. Перша каже «тут логотип за кадром», друга «а тут він на місці». Рух між ними програма робить сама. З однією точкою нічого не рухатиметься.</p>
 <h2>Логотип вилітає зверху</h2>
@@ -25,17 +27,20 @@
 <li>В інспекторі (<b>Command-4</b>) біля <b>Position</b> натисни ромбик із плюсом.</li>
 <li>Повернися на початок і зміни <b>Y</b>, щоб логотип вийшов за верхній край.</li>
 </ol>
+<figure class="sh"><img src="../img/k-fc14-98.webp" alt="Дві точки: логотип за кадром і на місці" width="1200" height="736" loading="lazy" decoding="async"><figcaption>Дві точки: логотип за кадром і на місці</figcaption></figure>
 <p>Друга точка з'явиться сама. Я завжди починаю з кінцевого положення: так простіше поставити рівно.</p>
 <h2>Розмий фон під логотипом</h2>
 <p>Накинь на відео ефект <b>Gaussian</b>. Там, де логотип зупиняється, постав точку на силі розмиття. Трохи раніше зменш її до нуля. Логотип прилітає, фон розмивається, увага там, де треба.</p>
+<figure class="sh"><img src="../img/k-fc14-142.webp" alt="Gaussian на фоні під логотипом" width="1200" height="736" loading="lazy" decoding="async"><figcaption>Gaussian на фоні під логотипом</figcaption></figure>
 <p>Можна ще притемнити: поклади між відео й логотипом чорну заливку з генераторів і анімуй її <b>Opacity</b> від 0 до потрібного значення.</p>
 <h2>Кіношні смуги</h2>
 <p>У розділі <b>Crop</b> постав точки на Top і Bottom зі значенням 0, а за секунду впиши однакові числа, наприклад 250 для 4K. Смуги насунуться зверху й знизу. Гарно працює перед драматичним моментом.</p>
+<figure class="sh"><img src="../img/k-fc14-885.webp" alt="Crop зверху й знизу по 250 пікселів" width="1200" height="736" loading="lazy" decoding="async"><figcaption>Crop зверху й знизу по 250 пікселів</figcaption></figure>
 <h2>Як змінити швидкість</h2>
 <p>Виділи кліп і натисни <b>Control-V</b>: над ним відкриється доріжка з точками. Зсунь їх ближче, і рух стане швидшим.</p>
 <h2>Часта помилка</h2>
 <p>Хочеш, щоб об'єкт постояв, а потім поїхав далі? Постав дві однакові точки: на початку паузи й у кінці. Без другої він почне повзти одразу.</p>
-<aside><p>У курсі Final Cut Pro це показано на відео, з файлами для практики.</p><a class="btn" href="../final-cut.html">Подивитися програму</a></aside>
+<aside class="ur" id="urok"><h2>Як це виглядає на практиці</h2><video controls preload="none" playsinline width="1280" height="720" poster="../img/k-fc14-48-p.webp" src="../video/k-fc14-48.mp4"></video><p>Уривок з уроку 14 «Анімація та ключові точки», курс Final Cut Pro.</p><p>Хочеш побачити більше? Весь урок і файли для практики є в курсі.</p><div class="ug"><a class="btn" href="../final-cut.html#kupyty">Купити курс</a><a href="https://kurs.editcat.app/proba#/fc/1">Спершу безкоштовні уроки</a></div></aside>
 <h2>Читай також</h2>
 <ul><li><a href="tytry-final-cut.html">Титри у Final Cut Pro: як додати, змінити й установити свої</a></li><li><a href="rozmyty-oblychchia-final-cut.html">Як розмити обличчя або номер авто у Final Cut Pro</a></li></ul></article></div></section>
 

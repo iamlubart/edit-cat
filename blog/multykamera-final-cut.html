@@ -10,14 +10,17 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Мультикамера у Final Cut Pro: як змонтувати інтерв'ю з кількох камер", "description": "Як синхронізувати кілька камер у Final Cut Pro за звуком, розкласти мікрофони, перемикати ракурси під час монтажу й прибрати клацання на стиках.", "image": "https://editcat.app/img/st-multykamera-final-cut.webp", "datePublished": "2026-12-25", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/multykamera-final-cut.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
 <link rel="icon" href="../img/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
-<link rel="stylesheet" href="../style.css?v=15"><script src="../menu.js?v=2" defer></script></head><body>
+<link rel="stylesheet" href="../style.css?v=16"><script src="../menu.js?v=2" defer></script><script type="application/ld+json" class="v">{"@context": "https://schema.org", "@type": "VideoObject", "name": "Мультикамера: монтаж інтерв'ю: уривок уроку", "description": "Уривок з уроку 18 курсу Final Cut Pro від Edit Cat.", "thumbnailUrl": "https://editcat.app/img/k-fc18-85-p.webp", "uploadDate": "2026-12-26", "duration": "PT54S", "contentUrl": "https://editcat.app/video/k-fc18-85.mp4"}</script>
+</head><body>
 <header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
 <nav id="menu" aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html" class="up">Про мене</a><a href="../kursy.html" class="up">Курси</a><a href="../blog.html" aria-current="page" class="up">Блог</a><a class="mo" href="https://kurs.editcat.app/proba">Безкоштовні уроки</a><a class="mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a></nav><a class="in up" href="https://kurs.editcat.app/kurs">Увійти</a><button class="mb" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"></button></header>
 <main>
 <section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Мультикамера у Final Cut Pro: як змонтувати інтерв'ю з кількох камер</h1><p class="meta">Любомир Гаврильчак, 25 грудня 2026<br><a href="../blog.html#final-cut">Final Cut Pro</a> · <a href="../blog.html#montazh">Монтаж</a></p><img src="../img/st-multykamera-final-cut.webp" alt="" width="1200" height="675">
 <p>Інтерв'ю або подкаст, зняті на дві камери, не треба зводити вручну. Final Cut Pro сам синхронізує записи за звуком, а тобі лишиться перемикати ракурси. Ось порядок, який економить найбільше часу.</p>
+<p class="vl"><a href="#urok">▶ Подивитися на відео, 54 с</a></p>
 <h2>Підготуй файли</h2>
 <p>Часто одна камера розбиває запис на кілька файлів. Якщо нічого не вказати, програма може прийняти їх за різні камери. Тому виділи всі файли однієї камери, відкрий в інспекторі вкладку Info і впиши однакове <b>Camera Name</b>. Зроби так для кожної камери.</p>
+<figure class="sh"><img src="../img/k-fc18-98.webp" alt="Однакове Camera Name для файлів однієї камери" width="810" height="455" loading="lazy" decoding="async"><figcaption>Однакове Camera Name для файлів однієї камери</figcaption></figure>
 <h2>Створи мультикамеру</h2>
 <ol>
 <li>Виділи всі файли в браузері.</li>
@@ -25,6 +28,7 @@
 <li>Увімкни синхронізацію за звуком: <b>Use audio for synchronization</b>.</li>
 <li>Відкрий <b>Use Custom Settings</b> і постав ту саму роздільну здатність і частоту кадрів, що в матеріалі. Якщо знімали 25 кадрів, став 25, інакше звук може розійтися з картинкою.</li>
 </ol>
+<figure class="sh"><img src="../img/k-fc18-124.webp" alt="Use Custom Settings: роздільність і частота, як у матеріалу" width="850" height="525" loading="lazy" decoding="async"><figcaption>Use Custom Settings: роздільність і частота, як у матеріалу</figcaption></figure>
 <h2>Спершу звук і колір, потім нарізка</h2>
 <p>Відкрий мультикамеру подвійним натисканням і зроби все загальне всередині. Тоді кожна правка одразу з'явиться в усьому інтерв'ю.</p>
 <ul>
@@ -36,12 +40,15 @@
 <p>Як саме зробити голос гучним і чистим, я описав у <a href="zvuk-podkast-final-cut.html">статті про звук подкасту</a>.</p>
 <h2>Перемикай ракурси</h2>
 <p>Відкрий панель <b>Angles</b> і вибери перемикання лише відео, без звуку. Тепер на клавіатурі цифра 1 ставить першу камеру, цифра 2 другу. Якщо камера перемкнулася зарано, просто посунь стик.</p>
+<figure class="sh"><img src="../img/k-fc18-800.webp" alt="Панель Angles: ліворуч камери, праворуч результат" width="1200" height="736" loading="lazy" decoding="async"><figcaption>Панель Angles: ліворуч камери, праворуч результат</figcaption></figure>
 <p>Довге інтерв'ю розріж на частини по 10–15 хвилин: програмі легше прораховувати їх окремо.</p>
 <h2>Один ракурс можна перетворити на два</h2>
 <p>Коли людина говорить довго, а камера одна, скопіюй її в новий кут і зроби крупніший план. Тепер є на що перемкнутися, коли вирізаєш паузу чи обмовку. Це працює, якщо знято з запасом якості, наприклад у 4K для ролика у Full HD.</p>
+<figure class="sh"><img src="../img/k-fc18-1000.webp" alt="Копія тієї самої камери з крупнішим планом" width="1200" height="736" loading="lazy" decoding="async"><figcaption>Копія тієї самої камери з крупнішим планом</figcaption></figure>
 <h2>Прибери клацання на стиках</h2>
 <p>Після нарізки на стиках може клацати звук. Виділи все й застосуй <b>Modify → Adjust Audio Fades → Crossfade</b>. Роби це наприкінці, бо нові розрізи знову будуть без переходу.</p>
-<aside><p>У курсі Final Cut Pro це показано на відео, з файлами для практики.</p><a class="btn" href="../final-cut.html">Подивитися програму</a></aside>
+<figure class="sh"><img src="../img/k-fc18-942.webp" alt="Modify → Adjust Audio Fades → Crossfade" width="850" height="480" loading="lazy" decoding="async"><figcaption>Modify → Adjust Audio Fades → Crossfade</figcaption></figure>
+<aside class="ur" id="urok"><h2>Як це виглядає на практиці</h2><video controls preload="none" playsinline width="1280" height="720" poster="../img/k-fc18-85-p.webp" src="../video/k-fc18-85.mp4"></video><p>Уривок з уроку 18 «Мультикамера: монтаж інтерв'ю», курс Final Cut Pro.</p><p>Хочеш побачити більше? Весь урок і файли для практики є в курсі.</p><div class="ug"><a class="btn" href="../final-cut.html#kupyty">Купити курс</a><a href="https://kurs.editcat.app/proba#/fc/1">Спершу безкоштовні уроки</a></div></aside>
 <h2>Читай також</h2>
 <ul><li><a href="zvuk-podkast-final-cut.html">Як обробити звук подкасту у Final Cut Pro</a></li><li><a href="proksi-final-cut.html">Проксі у Final Cut Pro: що робити, коли відео гальмує</a></li></ul></article></div></section>
 </main>
