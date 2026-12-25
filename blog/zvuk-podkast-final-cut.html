@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Обробка звуку подкасту у Final Cut Pro: гучність і шум | Edit Cat</title>
+<meta name="description" content="Тихий голос, шум на фоні, звук в одному вусі. Як у Final Cut Pro зробити голос подкасту гучним і чистим: Dual Mono, Gain, Loudness, Limiter, Voice Isolation.">
+<link rel="canonical" href="https://editcat.app/blog/zvuk-podkast-final-cut.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Edit Cat"><meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Як обробити звук подкасту у Final Cut Pro"><meta property="og:description" content="Тихий голос, шум на фоні, звук в одному вусі. Як у Final Cut Pro зробити голос подкасту гучним і чистим: Dual Mono, Gain, Loudness, Limiter, Voice Isolation.">
+<meta property="og:url" content="https://editcat.app/blog/zvuk-podkast-final-cut.html"><meta property="og:image" content="https://editcat.app/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Як обробити звук подкасту у Final Cut Pro", "description": "Тихий голос, шум на фоні, звук в одному вусі. Як у Final Cut Pro зробити голос подкасту гучним і чистим: Dual Mono, Gain, Loudness, Limiter, Voice Isolation.", "image": "https://editcat.app/img/st-zvuk-podkast-final-cut.webp", "datePublished": "2026-12-25", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/zvuk-podkast-final-cut.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../style.css?v=3"></head><body>
+<header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
+<nav aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html">ПРО МЕНЕ</a><a href="../kursy.html">КУРСИ</a><a href="../blog.html" aria-current="page">БЛОГ</a></nav><a class="btn" href="../pidtrymka.html">ПІДТРИМАТИ</a></header>
+<main>
+<section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Як обробити звук подкасту у Final Cut Pro</h1><p class="meta">Любомир Гаврильчак, 25 грудня 2026</p><img src="../img/st-zvuk-podkast-final-cut.webp" alt="" width="1200" height="675">
+<p>Голос записаний тихо, в одному вусі гучніше, на фоні шумить. Усе це можна виправити в самому Final Cut Pro, без окремої програми для звуку. Ось порядок, у якому я обробляю подкасти.</p>
+<h2>Довіряй шкалі, а не вухам</h2>
+<p>Те, що ти добре чуєш голос у своїх навушниках, ще не означає нормальну гучність. Увімкни шкалу рівнів під в'ювером і дивись на неї. Я орієнтуюся так: піки голосу мають бути між <b>−6 і 0 дБ</b> і ніколи не переходити за 0.</p>
+<h2>Крок 1. Прибери стерео</h2>
+<p>Для голосу стерео не потрібне, а різна гучність у вухах втомлює. Відкрий інспектор звуку, зміни <b>Stereo</b> на <b>Dual Mono</b> і вимкни тихіший канал. Залишиться один, однаковий для обох вух.</p>
+<h2>Крок 2. Підніми гучність</h2>
+<p>Повзунок Volume піднімає звук максимум на 12 дБ. Для дуже тихого запису цього мало. Тоді:</p>
+<ol>
+<li>знайди в ефектах <b>Gain</b> і накинь на кліп. У моєму прикладі запис був біля −30 дБ, і я додав 24;</li>
+<li>у розділі Audio Analysis увімкни <b>Loudness</b>. За потреби підкрути Uniformity, тоді тихі й гучні місця стануть ближчими.</li>
+</ol>
+<p>Роби це саме після Dual Mono: коли міняєш канали, попередні корекції скидаються.</p>
+<h2>Крок 3. Постав обмежувач</h2>
+<p>Коли голос піднято, окремі слова починають вилазити за 0 дБ і хриплять. Додай ефект <b>Limiter</b>: він притисне піки, а решту не зачепить.</p>
+<h2>Крок 4. Прибери шум</h2>
+<p>Увімкни <b>Voice Isolation</b>. Не став 100%: шум зникне, але голос стане неприродним. Я тримаю приблизно 50% або менше.</p>
+<h2>Крок 5. Додай виразності</h2>
+<p>Якщо голос глухий, відкрий еквалайзер і трохи підніми низькі та високі частоти. Рухай повзунки й слухай, бо кожен голос інший.</p>
+<h2>Перевірка перед експортом</h2>
+<ul>
+<li>піки між −6 і 0 дБ;</li>
+<li>немає перевантажень;</li>
+<li>шум не відволікає;</li>
+<li>голос приємно слухати в навушниках кілька хвилин поспіль.</li>
+</ul>
+<aside><p>У курсі Final Cut Pro це показано на відео, з файлами для практики.</p><a class="btn" href="../final-cut.html">Подивитися програму</a></aside>
+<h2>Читай також</h2>
+<ul><li><a href="multykamera-final-cut.html">Мультикамера у Final Cut Pro: як змонтувати інтерв'ю з кількох камер</a></li><li><a href="skorotyty-muzyku-pid-video.html">Як скоротити музику під відео, щоб кінець не обривався</a></li></ul></article></div></section>
+</main>
+<footer><div><ul><li><a href="https://www.instagram.com/iamlubart">Instagram</a></li><li><a href="https://www.facebook.com/iamlubart">Facebook</a></li><li><a href="https://www.tiktok.com/@iameditcat">Tiktok</a></li><li><a href="https://www.youtube.com/@editcat">YouTube</a></li></ul><a href="../umovy.html">Умови та Положення</a></div><p><span>© <script>document.write(new Date().getFullYear())</script></span><span>Оплата карткою, Apple Pay, Google Pay</span></p></footer>
+<a class="ask" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a>
+</body></html>

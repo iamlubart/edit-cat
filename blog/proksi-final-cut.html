@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Проксі у Final Cut Pro: як створити й увімкнути | Edit Cat</title>
+<meta name="description" content="Final Cut Pro гальмує на 4K або відео з дрона? Як створити проксі, увімкнути їх, перенести на інший диск і не вивести готове відео в низькій якості.">
+<link rel="canonical" href="https://editcat.app/blog/proksi-final-cut.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Edit Cat"><meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Проксі у Final Cut Pro: що робити, коли відео гальмує"><meta property="og:description" content="Final Cut Pro гальмує на 4K або відео з дрона? Як створити проксі, увімкнути їх, перенести на інший диск і не вивести готове відео в низькій якості.">
+<meta property="og:url" content="https://editcat.app/blog/proksi-final-cut.html"><meta property="og:image" content="https://editcat.app/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Проксі у Final Cut Pro: що робити, коли відео гальмує", "description": "Final Cut Pro гальмує на 4K або відео з дрона? Як створити проксі, увімкнути їх, перенести на інший диск і не вивести готове відео в низькій якості.", "image": "https://editcat.app/img/st-proksi-final-cut.webp", "datePublished": "2026-12-25", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/proksi-final-cut.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../style.css?v=3"></head><body>
+<header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
+<nav aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html">ПРО МЕНЕ</a><a href="../kursy.html">КУРСИ</a><a href="../blog.html" aria-current="page">БЛОГ</a></nav><a class="btn" href="../pidtrymka.html">ПІДТРИМАТИ</a></header>
+<main>
+<section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Проксі у Final Cut Pro: що робити, коли відео гальмує</h1><p class="meta">Любомир Гаврильчак, 25 грудня 2026</p><img src="../img/st-proksi-final-cut.webp" alt="" width="1200" height="675">
+<p>Плейхед стрибає раз на секунду, відео запускається із затримкою, після кожного розрізу чекаєш на картинку. Найчастіше справа у важких файлах: 4K, матеріал із дрона, сильно стиснуте відео. Монтувати так можна, але швидко починаєш ненавидіти монтаж. Виручають проксі.</p>
+<h2>Що таке проксі</h2>
+<p>Проксі це легкі копії твоїх відео. Оригінали лежать на диску недоторкані, а на таймлайні ти працюєш із маленькими файлами. Нарізка, ефекти й титри зберігаються в проєкті, тому перед експортом ти просто повертаєшся до оригіналів.</p>
+<h2>Як зрозуміти, що вони потрібні</h2>
+<ul>
+<li>відео програється ривками;</li>
+<li>після натискання пробілу є пауза;</li>
+<li>при прокручуванні таймлайна кадри з'являються із запізненням.</li>
+</ul>
+<p>Якщо все плавно, проксі не потрібні.</p>
+<h2>Як створити проксі</h2>
+<ol>
+<li>Знайди важкі файли в браузері Final Cut і виділи їх.</li>
+<li>Натисни праву кнопку й вибери <b>Transcode Media</b>.</li>
+<li>Постав галочку <b>Create proxy media</b>, кодек H.264, розмір 50%.</li>
+<li>Натисни OK і дочекайся кінця. Якщо файлів багато, залиш комп'ютер на ніч.</li>
+</ol>
+<p>Місця вони займають небагато: в моєму уроці 10 кліпів зайняли 111 МБ.</p>
+<h2>Як увімкнути проксі</h2>
+<p>Після створення нічого не зміниться, поки не перемкнеш перегляд. У меню <b>View</b> над в'ювером вибери:</p>
+<ul>
+<li><b>Proxy Preferred</b>: програма бере проксі, а де їх немає, показує оригінал;</li>
+<li><b>Proxy Only</b>: показує лише проксі. Так зручно побачити, для яких файлів ти їх ще не зробив.</li>
+</ul>
+<h2>Не забудь перемкнути назад</h2>
+<p>Перед експортом поверни в меню View перегляд з оригіналів. Інакше Final Cut виведе відео з легких копій. Він попередить про це у вікні експорту, але попередження легко пропустити.</p>
+<h2>Якщо гальмує лише один шматок</h2>
+<p>Буває, що файли легкі, а гальмує місце, де на екрані одразу шість відео або багато ефектів. Проксі тут не обов'язкові. Виділи цю ділянку й зроби пререндер: у стандартних налаштуваннях це <b>Control-R</b>. Крапки над таймлайном зникнуть, і відео піде плавно. Пререндер займає місце на диску, у моєму прикладі 500 МБ.</p>
+<p>Коли гальмує трохи, спершу спробуй у меню View замінити <b>Better Quality</b> на <b>Better Performance</b>. Іноді цього досить.</p>
+<aside><p>У курсі Final Cut Pro це показано на відео, з файлами для практики.</p><a class="btn" href="../final-cut.html">Подивитися програму</a></aside>
+<h2>Читай також</h2>
+<ul><li><a href="mistse-na-dysku-final-cut.html">Final Cut Pro займає багато місця: що можна видалити</a></li><li><a href="pomylky-renderu-final-cut.html">Final Cut Pro не рендерить відео: що перевірити</a></li></ul></article></div></section>
+</main>
+<footer><div><ul><li><a href="https://www.instagram.com/iamlubart">Instagram</a></li><li><a href="https://www.facebook.com/iamlubart">Facebook</a></li><li><a href="https://www.tiktok.com/@iameditcat">Tiktok</a></li><li><a href="https://www.youtube.com/@editcat">YouTube</a></li></ul><a href="../umovy.html">Умови та Положення</a></div><p><span>© <script>document.write(new Date().getFullYear())</script></span><span>Оплата карткою, Apple Pay, Google Pay</span></p></footer>
+<a class="ask" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a>
+</body></html>

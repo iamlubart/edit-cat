@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Плавна анімація в After Effects: Easy Ease і графіки | Edit Cat</title>
+<meta name="description" content="Анімація рухається, але виглядає як робот? Easy Ease, графік швидкості, Motion Blur і зациклення в After Effects простими словами.">
+<link rel="canonical" href="https://editcat.app/blog/plavna-animatsiia-after-effects.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Edit Cat"><meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Плавна анімація в After Effects: чому рух виглядає механічним"><meta property="og:description" content="Анімація рухається, але виглядає як робот? Easy Ease, графік швидкості, Motion Blur і зациклення в After Effects простими словами.">
+<meta property="og:url" content="https://editcat.app/blog/plavna-animatsiia-after-effects.html"><meta property="og:image" content="https://editcat.app/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Плавна анімація в After Effects: чому рух виглядає механічним", "description": "Анімація рухається, але виглядає як робот? Easy Ease, графік швидкості, Motion Blur і зациклення в After Effects простими словами.", "image": "https://editcat.app/img/st-plavna-animatsiia-after-effects.webp", "datePublished": "2026-12-25", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/plavna-animatsiia-after-effects.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../style.css?v=3"></head><body>
+<header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
+<nav aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html">ПРО МЕНЕ</a><a href="../kursy.html">КУРСИ</a><a href="../blog.html" aria-current="page">БЛОГ</a></nav><a class="btn" href="../pidtrymka.html">ПІДТРИМАТИ</a></header>
+<main>
+<section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Плавна анімація в After Effects: чому рух виглядає механічним</h1><p class="meta">Любомир Гаврильчак, 25 грудня 2026</p><img src="../img/st-plavna-animatsiia-after-effects.webp" alt="" width="1200" height="675">
+<p>Поставив дві точки, об'єкт поїхав зліва направо, але виглядає дешево. Зазвичай причина одна: він рухається з постійною швидкістю. У житті так майже нічого не рухається. Машина розганяється з нуля і гальмує перед зупинкою, і око чекає того самого від графіки.</p>
+<h2>Easy Ease за одну кнопку</h2>
+<ol>
+<li>Виділи обидві ключові точки.</li>
+<li>Натисни <b>F9</b>.</li>
+</ol>
+<p>Точки зміняться з ромбів на пісочні годинники, а рух отримає розгін і гальмування. Це вже помітно краще.</p>
+<h2>Налаштуй графік швидкості</h2>
+<p>F9 дає однаковий результат для всіх. Щоб рух мав характер, відкрий <b>Graph Editor</b> і вибери <b>Edit Speed Graph</b>. По горизонталі час, по вертикалі швидкість.</p>
+<p>Потягни ручки точок:</p>
+<ul>
+<li>пік ближче до початку: об'єкт швидко влітає й м'яко зупиняється. Добре для появи титрів;</li>
+<li>пік ближче до кінця: повільно рушає й різко вилітає. Добре для зникнення;</li>
+<li>пік посередині: спокійний рух з однієї точки в іншу.</li>
+</ul>
+<p>Якщо графік схожий на рівну лінію, рух залишився механічним.</p>
+<h2>Увімкни Motion Blur</h2>
+<p>Помахай рукою перед камерою, і вона розмиється. Графіка без розмиття на швидкому русі здається ривками. Увімкни <b>Motion Blur</b> для шару й загальний перемикач над таймлайном. Чим швидший рух, тим сильніше розмиття, а нерухомі елементи залишаться чіткими.</p>
+<h2>Зациклений рух</h2>
+<p>Для фону чи іконки, яка рухається весь ролик, не треба копіювати точки. Затисни Alt (на маку Option), натисни на годинник біля параметра й напиши:</p>
+<ul>
+<li><code>loopOut()</code> повторює рух від початку;</li>
+<li><code>loopOut("pingpong")</code> рухає туди й назад, як м'ячик.</li>
+</ul>
+<p>Вистачить двох ключових точок. Що ближче вони одна до одної, то швидший цикл.</p>
+<h2>Швидше з плагіном</h2>
+<p>Коли анімації багато, щоразу відкривати графіки довго. Я користуюся плагіном <b>Motion Tools</b>: розгін і гальмування там задаються повзунками одразу для всіх виділених точок.</p>
+<h2>Вправа на 15 хвилин</h2>
+<p>Зроби два квадрати, які проїжджають той самий шлях за дві секунди. Перший залиш як є, другому додай Easy Ease, графік і Motion Blur. Запусти разом. Після цього механічний рух помічатимеш усюди.</p>
+<aside><p>У курсі це показано крок за кроком, з файлами для практики.</p><a class="btn" href="../after-effects.html">Подивитися програму</a></aside>
+<h2>Читай також</h2>
+<ul><li><a href="trekinh-after-effects.html">Трекінг в After Effects: як прикріпити текст до об'єкта у відео</a></li><li><a href="bitreit-dlia-video.html">Який бітрейт ставити при експорті відео</a></li></ul></article></div></section>
+</main>
+<footer><div><ul><li><a href="https://www.instagram.com/iamlubart">Instagram</a></li><li><a href="https://www.facebook.com/iamlubart">Facebook</a></li><li><a href="https://www.tiktok.com/@iameditcat">Tiktok</a></li><li><a href="https://www.youtube.com/@editcat">YouTube</a></li></ul><a href="../umovy.html">Умови та Положення</a></div><p><span>© <script>document.write(new Date().getFullYear())</script></span><span>Оплата карткою, Apple Pay, Google Pay</span></p></footer>
+<a class="ask" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a>
+</body></html>
