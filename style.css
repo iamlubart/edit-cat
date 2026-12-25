@@ -184,3 +184,6 @@ h1,h2,h3{text-wrap:balance}
 .buy.show{visibility:visible;transform:none}.buy b{font-size:20px;white-space:nowrap}.buy .btn{flex:1}
 }
 @media(max-width:820px) and (prefers-reduced-motion:reduce){.buy,.mb::before,.mb::after{transition:none}}
+.fl{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}.fl+.fl{margin-top:14px}.fl button{min-height:40px;padding:0 18px;border:1px solid #55565e;border-radius:20px;background:none;color:#fff;font:inherit;font-size:15px;white-space:nowrap;cursor:pointer}.fl button:hover{border-color:var(--lil)}.fl [aria-pressed=true]{background:#fff;border-color:#fff;color:#000}.fl button:disabled{opacity:.35;cursor:default;border-color:#55565e}
+.item[hidden]{display:none}.item h2{padding-bottom:8px}.item p{margin:0;padding:0 22px 22px;font-size:14px;color:#b9bac4}.post .meta a{color:var(--lil)}
+@media(max-width:600px){.fl{flex-wrap:nowrap;overflow-x:auto;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scrollbar-width:none;gap:8px;margin-top:20px}.fl+.fl{margin-top:10px}.fl button{flex:none;min-height:44px;border-radius:22px}.item h2{padding:12px 16px 4px}.item p{padding:0 16px 12px}}

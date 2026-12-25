@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Анімація у Final Cut Pro: ключові точки для початківців | Edit Cat</title>
+<meta name="description" content="Як працюють ключові точки у Final Cut Pro: виліт логотипа, плавне розмиття фону й кіношні смуги. Покроково для початківців.">
+<link rel="canonical" href="https://editcat.app/blog/kliuchovi-tochky-final-cut.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Edit Cat"><meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Ключові точки у Final Cut Pro: анімація логотипа й тексту"><meta property="og:description" content="Як працюють ключові точки у Final Cut Pro: виліт логотипа, плавне розмиття фону й кіношні смуги. Покроково для початківців.">
+<meta property="og:url" content="https://editcat.app/blog/kliuchovi-tochky-final-cut.html"><meta property="og:image" content="https://editcat.app/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Ключові точки у Final Cut Pro: анімація логотипа й тексту", "description": "Як працюють ключові точки у Final Cut Pro: виліт логотипа, плавне розмиття фону й кіношні смуги. Покроково для початківців.", "image": "https://editcat.app/img/og.jpg", "datePublished": "2026-12-26", "articleSection": "Титри й анімація", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/kliuchovi-tochky-final-cut.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../style.css?v=13"><script src="../menu.js?v=2" defer></script></head><body>
+<header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
+<nav id="menu" aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html" class="up">Про мене</a><a href="../kursy.html" class="up">Курси</a><a href="../blog.html" aria-current="page" class="up">Блог</a><a class="mo" href="https://kurs.editcat.app/proba">Безкоштовні уроки</a><a class="mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a></nav><a class="in up" href="https://kurs.editcat.app/kurs">Увійти</a><button class="mb" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"></button></header>
+<main>
+<section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Ключові точки у Final Cut Pro: анімація логотипа й тексту</h1><p class="meta">Любомир Гаврильчак, 26 грудня 2026<br><a href="../blog.html#final-cut">Final Cut Pro</a> · <a href="../blog.html#animatsiia">Титри й анімація</a></p>
+<p>Щоб логотип вилетів зверху або фон плавно розмився, After Effects не потрібен. Вистачить двох ключових точок у самому Final Cut Pro.</p>
+<h2>Як це працює</h2>
+<p>Ключова точка запам'ятовує значення в певний момент. Перша каже «тут логотип за кадром», друга «а тут він на місці». Рух між ними програма робить сама. З однією точкою нічого не рухатиметься.</p>
+<h2>Логотип вилітає зверху</h2>
+<ol>
+<li>Поклади логотип над відео й постав його туди, де він має зупинитися.</li>
+<li>Перейди на секунду вперед від початку логотипа.</li>
+<li>В інспекторі (<b>Command-4</b>) біля <b>Position</b> натисни ромбик із плюсом.</li>
+<li>Повернися на початок і зміни <b>Y</b>, щоб логотип вийшов за верхній край.</li>
+</ol>
+<p>Друга точка з'явиться сама. Я завжди починаю з кінцевого положення: так простіше поставити рівно.</p>
+<h2>Розмий фон під логотипом</h2>
+<p>Накинь на відео ефект <b>Gaussian</b>. Там, де логотип зупиняється, постав точку на силі розмиття. Трохи раніше зменш її до нуля. Логотип прилітає, фон розмивається, увага там, де треба.</p>
+<p>Можна ще притемнити: поклади між відео й логотипом чорну заливку з генераторів і анімуй її <b>Opacity</b> від 0 до потрібного значення.</p>
+<h2>Кіношні смуги</h2>
+<p>У розділі <b>Crop</b> постав точки на Top і Bottom зі значенням 0, а за секунду впиши однакові числа, наприклад 250 для 4K. Смуги насунуться зверху й знизу. Гарно працює перед драматичним моментом.</p>
+<h2>Як змінити швидкість</h2>
+<p>Виділи кліп і натисни <b>Control-V</b>: над ним відкриється доріжка з точками. Зсунь їх ближче, і рух стане швидшим.</p>
+<h2>Часта помилка</h2>
+<p>Хочеш, щоб об'єкт постояв, а потім поїхав далі? Постав дві однакові точки: на початку паузи й у кінці. Без другої він почне повзти одразу.</p>
+<aside><p>У курсі Final Cut Pro це показано на відео, з файлами для практики.</p><a class="btn" href="../final-cut.html">Подивитися програму</a></aside>
+<h2>Читай також</h2>
+<ul><li><a href="tytry-final-cut.html">Титри у Final Cut Pro: як додати, змінити й установити свої</a></li><li><a href="rozmyty-oblychchia-final-cut.html">Як розмити обличчя або номер авто у Final Cut Pro</a></li></ul></article></div></section>
+
+</main>
+<footer><a class="btn w mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a><div><ul><li><a href="https://www.instagram.com/iamlubart">Instagram</a></li><li><a href="https://www.facebook.com/iamlubart">Facebook</a></li><li><a href="https://www.tiktok.com/@iameditcat">Tiktok</a></li><li><a href="https://www.youtube.com/@editcat">YouTube</a></li></ul><a href="../umovy.html">Умови та Положення</a><a class="pid" href="https://send.monobank.ua/jar/6WUFX7Mb1" target="_blank" rel="noopener">Підтримати</a></div><p><span>© <script>document.write(new Date().getFullYear())</script></span><span>Оплата карткою, Apple Pay, Google Pay</span></p></footer>
+<a class="ask" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a>
+</body></html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сповільнення відео у Final Cut Pro без ривків | Edit Cat</title>
+<meta name="description" content="Як зробити slow motion у Final Cut Pro: скільки кадрів потрібно, коли вмикати Optical Flow і як плавно змінити швидкість у межах кліпу.">
+<link rel="canonical" href="https://editcat.app/blog/spovilnennia-video-final-cut.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Edit Cat"><meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Як сповільнити відео у Final Cut Pro, щоб воно було плавним"><meta property="og:description" content="Як зробити slow motion у Final Cut Pro: скільки кадрів потрібно, коли вмикати Optical Flow і як плавно змінити швидкість у межах кліпу.">
+<meta property="og:url" content="https://editcat.app/blog/spovilnennia-video-final-cut.html"><meta property="og:image" content="https://editcat.app/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Як сповільнити відео у Final Cut Pro, щоб воно було плавним", "description": "Як зробити slow motion у Final Cut Pro: скільки кадрів потрібно, коли вмикати Optical Flow і як плавно змінити швидкість у межах кліпу.", "image": "https://editcat.app/img/og.jpg", "datePublished": "2026-12-26", "articleSection": "Ефекти", "inLanguage": "uk", "mainEntityOfPage": "https://editcat.app/blog/spovilnennia-video-final-cut.html", "author": {"@type": "Person", "name": "Любомир Гаврильчак", "url": "https://editcat.app/pro-mene.html"}, "publisher": {"@type": "Organization", "name": "Edit Cat", "url": "https://editcat.app/"}}</script>
+<link rel="icon" href="../img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Montserrat:wght@400;500;700&family=Wix+Madefor+Display:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="../style.css?v=13"><script src="../menu.js?v=2" defer></script></head><body>
+<header><a href="../index.html"><img src="../img/logo.svg" alt="" width="54" height="49">Edit Cat</a>
+<nav id="menu" aria-label="Меню"><a href="../index.html">HOME</a><a href="../pro-mene.html" class="up">Про мене</a><a href="../kursy.html" class="up">Курси</a><a href="../blog.html" aria-current="page" class="up">Блог</a><a class="mo" href="https://kurs.editcat.app/proba">Безкоштовні уроки</a><a class="mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a></nav><a class="in up" href="https://kurs.editcat.app/kurs">Увійти</a><button class="mb" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"></button></header>
+<main>
+<section class="blog"><div><a class="crumb" href="../blog.html">Всі статті</a><article class="post"><h1>Як сповільнити відео у Final Cut Pro, щоб воно було плавним</h1><p class="meta">Любомир Гаврильчак, 26 грудня 2026<br><a href="../blog.html#final-cut">Final Cut Pro</a> · <a href="../blog.html#efekty">Ефекти</a></p>
+<p>Сповільнив відео вдвічі, а воно смикається. Річ не в програмі, а в кількості кадрів, які записала камера.</p>
+<h2>Скільки кадрів потрібно</h2>
+<p>Поділи частоту кадрів кліпу на частоту проєкту. Для проєкту на 25 кадрів:</p>
+<ul>
+<li>50 кадрів можна сповільнити у 2 рази;</li>
+<li>100 кадрів у 4 рази;</li>
+<li>25 кадрів сповільнювати нема куди: зайвих кадрів немає.</li>
+</ul>
+<p>Частоту кліпу видно в інспекторі, на вкладці з інформацією про файл.</p>
+<h2>Як сповільнити</h2>
+<p>Вибери кліп і відкрий <b>Modify → Retime → Slow → 50%</b>. Те саме меню є під в'ювером, кнопка зі спідометром. Пункт <b>Automatic Speed</b> сам підбере швидкість так, щоб показати кожен знятий кадр.</p>
+<p>Звук сповільниться разом із відео, тож його зазвичай вимикають.</p>
+<h2>Якщо знято на 25 кадрів</h2>
+<p>Final Cut може домалювати проміжні кадри. У тому ж меню Retime знайди <b>Video Quality</b> і вибери <b>Optical Flow</b>. На комп'ютерах з Apple silicon є ще кращий варіант, <b>Smooth Slo-Mo</b>, але рахує він довше.</p>
+<p>Домальовування добре працює, коли рух повільний: людина повертає голову, їде машина здалеку. Швидкі руки, штанга в залі чи бризки води можуть двоїтися. Обов'язково передивися результат.</p>
+<h2>Змінна швидкість</h2>
+<p>Щоб швидко проскочити момент, а важливе показати повільно, постав плейхед на межу й вибери в меню Retime пункт <b>Blade Speed</b>. Кліп поділиться на частини з різною швидкістю, а між ними буде плавний перехід, який можна розтягнути.</p>
+<p>Два правила, щоб це виглядало добре:</p>
+<ul>
+<li>пришвидшуй рух в один бік, без тряски вліво-вправо;</li>
+<li>перехід роби плавним, без різкого стрибка.</li>
+</ul>
+<aside><p>У курсі Final Cut Pro це показано на відео, з файлами для практики.</p><a class="btn" href="../final-cut.html">Подивитися програму</a></aside>
+<h2>Читай також</h2>
+<ul><li><a href="chastota-kadriv.html">Скільки кадрів за секунду ставити: 25, 30 чи 50</a></li><li><a href="stabilizatsiia-final-cut.html">Як стабілізувати відео у Final Cut Pro</a></li></ul></article></div></section>
+
+</main>
+<footer><a class="btn w mo" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a><div><ul><li><a href="https://www.instagram.com/iamlubart">Instagram</a></li><li><a href="https://www.facebook.com/iamlubart">Facebook</a></li><li><a href="https://www.tiktok.com/@iameditcat">Tiktok</a></li><li><a href="https://www.youtube.com/@editcat">YouTube</a></li></ul><a href="../umovy.html">Умови та Положення</a><a class="pid" href="https://send.monobank.ua/jar/6WUFX7Mb1" target="_blank" rel="noopener">Підтримати</a></div><p><span>© <script>document.write(new Date().getFullYear())</script></span><span>Оплата карткою, Apple Pay, Google Pay</span></p></footer>
+<a class="ask" href="https://t.me/editcat_support_bot" target="_blank" rel="noopener">Запитати в Telegram</a>
+</body></html>
