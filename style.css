@@ -169,7 +169,7 @@ main>.band{margin:16px var(--g);padding:24px 20px;border-radius:16px;background:
 .list{margin-top:20px}.item h2{font-size:17px}.post li>a:only-child{display:inline-block;padding-block:8px}.post{margin-top:12px}.post .meta{font-size:15px;margin:10px 0 20px}.crumb{display:inline-block;line-height:44px}.terms h1{margin-bottom:20px}
 
 footer{padding:32px var(--g) 28px;background:none;border-top:1px solid var(--grey)}
-.btn.mo{display:flex}.more.mo{display:inline-block}.sign .mo{margin-top:16px}footer .mo{margin-bottom:20px}footer ul{gap:0 24px}footer a:not(.btn){display:block}footer .pid{margin-top:4px;line-height:42px;border-radius:22px;color:var(--soft)}footer p{margin-top:12px;padding-top:16px;border-color:var(--grey);color:var(--soft);gap:12px;flex-wrap:wrap}
+.btn.mo{display:flex}.hero .btn{display:none}.hero .more.fr{margin-top:20px!important;background:var(--acc)}.more.mo{display:inline-block}.sign .mo{margin-top:16px}footer .mo{margin-bottom:20px}footer ul{gap:0 24px}footer a:not(.btn){display:block}footer .pid{margin-top:4px;line-height:42px;border-radius:22px;color:var(--soft)}footer p{margin-top:12px;padding-top:16px;border-color:var(--grey);color:var(--soft);gap:12px;flex-wrap:wrap}
 
 /* Менше порожнього місця й повторів. */
 h1,h2,h3{text-wrap:balance}
